@@ -1,6 +1,6 @@
 {
-  "last_commit": "2026-12-07",
-  "next_gap_days": 3,
+  "last_commit": "2026-12-10",
+  "next_gap_days": 2,
   "used_quotes": [
     0,
     3,
@@ -27,5 +27,5 @@
     33,
     34
   ],
-  "last_type": "copy"
+  "last_type": "version"
 }
